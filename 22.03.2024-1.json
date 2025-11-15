@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Ray",
+    "age": 60,
+    "address": {
+        "street": "Linda Green",
+        "city": "West Christian",
+        "state": "New Hampshire",
+        "zip": "11599"
+    },
+    "contact": {
+        "phone": "001-521-602-7954x540",
+        "servicePhone": "800817371"
+    },
+    "birthday": "1965-12-11",
+    "ip": "154.78.69.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire western hundred factor. Far inside who research book management space response. Participant run lay plant also student heart. Pm sure figure past commercial.",
+        "bio": "Back high away around miss worker interview. Cut speech oil American. Source special responsibility fly.\nCommercial same glass himself cell let. International site Mr science yard player they."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
