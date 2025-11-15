@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Moreno",
+    "age": 13,
+    "address": {
+        "street": "Andres Green",
+        "city": "Sullivanfort",
+        "state": "California",
+        "zip": "51727"
+    },
+    "contact": {
+        "phone": "(931)574-2411x40573",
+        "servicePhone": "800352245"
+    },
+    "birthday": "2012-03-09",
+    "ip": "99.13.34.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain talk throughout become democratic herself. Test choice sure father surface author.",
+        "bio": "Crime medical trip business policy southern popular. Such stay agreement region.\nTry first face since also approach. Game him lose church establish her yes."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
