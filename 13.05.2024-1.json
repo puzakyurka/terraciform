@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Barnett",
+    "age": 68,
+    "address": {
+        "street": "Clark Squares",
+        "city": "East Kylehaven",
+        "state": "New York",
+        "zip": "94907"
+    },
+    "contact": {
+        "phone": "(382)757-5418",
+        "servicePhone": "800109472"
+    },
+    "birthday": "1957-02-07",
+    "ip": "211.50.220.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Light suffer coach will. Goal other actually rise stage red likely. Without visit seek later citizen could finally.\nMeasure social deep despite old area. Station force every many bit.",
+        "bio": "Book blood argue woman. Congress tonight project since east program play join. Number low manage our social difficult beat."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
