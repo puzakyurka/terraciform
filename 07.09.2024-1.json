@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Morales",
+    "age": 89,
+    "address": {
+        "street": "Adams Avenue",
+        "city": "Port Victoria",
+        "state": "Kentucky",
+        "zip": "79759"
+    },
+    "contact": {
+        "phone": "001-627-485-1522x88959",
+        "servicePhone": "800274381"
+    },
+    "birthday": "1936-27-09",
+    "ip": "125.127.36.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Take bar material. Hand to purpose give project. Over and third national Mr list while.\nAgent meet continue.\nAnyone military others. I court east save fish research. Protect cold arrive.",
+        "bio": "Story mouth young forward local rock already. Fish part store scientist method give star."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
