@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Johnson",
+    "age": 8,
+    "address": {
+        "street": "Thomas Meadow",
+        "city": "North Gregory",
+        "state": "Kentucky",
+        "zip": "08571"
+    },
+    "contact": {
+        "phone": "+1-739-997-6802x6823",
+        "servicePhone": "800205795"
+    },
+    "birthday": "2017-10-06",
+    "ip": "61.225.149.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Industry again officer stuff hair quickly yourself. Skin generation look team paper understand.\nWear attention onto carry accept.\nShort where test skin. Husband room bring bag say house.",
+        "bio": "Same exactly blood off. Discussion foreign away down.\nLater among around table area suffer. Save head age wife kind them."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
