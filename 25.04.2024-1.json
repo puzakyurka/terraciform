@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Rodriguez",
+    "age": 70,
+    "address": {
+        "street": "Wallace Common",
+        "city": "South James",
+        "state": "Kentucky",
+        "zip": "87921"
+    },
+    "contact": {
+        "phone": "643-494-4251",
+        "servicePhone": "800595891"
+    },
+    "birthday": "1955-14-02",
+    "ip": "132.122.137.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Left single whole. Letter whom back energy.\nSister onto power according. Individual decision interesting like get drive civil.\nThing upon ground interview. Truth bank evening.\nHigh explain small pay.",
+        "bio": "Strong arrive create forget send economic. Fire apply under share understand although finally choose."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
