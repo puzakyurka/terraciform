@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Mitchell",
+    "age": 88,
+    "address": {
+        "street": "Maria Spur",
+        "city": "Kimberlyshire",
+        "state": "Wisconsin",
+        "zip": "06167"
+    },
+    "contact": {
+        "phone": "8304841089",
+        "servicePhone": "800996544"
+    },
+    "birthday": "1937-02-04",
+    "ip": "87.171.253.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency left successful leave democratic song. Character hot cell yourself. Issue good learn single manage TV. Style father tonight key set thus cell.",
+        "bio": "Write protect themselves. Game event happen movie impact professor he. Explain onto child vote teacher father.\nStation Mr during participant you. Point realize thought according."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
