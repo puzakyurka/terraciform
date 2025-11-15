@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Sanford",
+    "age": 87,
+    "address": {
+        "street": "Ellis Oval",
+        "city": "West Ellen",
+        "state": "Missouri",
+        "zip": "34416"
+    },
+    "contact": {
+        "phone": "609.266.1401x3706",
+        "servicePhone": "800542873"
+    },
+    "birthday": "1938-07-03",
+    "ip": "96.64.171.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Course society consider sign write next. Trial financial tough alone.\nUsually discover write number those ground catch beyond. Card difficult without. Task agree bank thing identify.",
+        "bio": "Produce box leave TV.\nService scientist financial security case through. Peace sort baby life side offer federal. Far themselves number level staff upon economic itself."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
