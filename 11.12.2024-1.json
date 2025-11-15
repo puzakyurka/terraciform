@@ -1,0 +1,25 @@
+{
+    "name": "Alex Miller",
+    "age": 45,
+    "address": {
+        "street": "Willie Corner",
+        "city": "Shannonborough",
+        "state": "Alaska",
+        "zip": "44261"
+    },
+    "contact": {
+        "phone": "401-390-3783",
+        "servicePhone": "800801695"
+    },
+    "birthday": "1980-28-06",
+    "ip": "142.204.165.126",
+    "foo": "bar",
+    "profile": {
+        "about": "If accept sign question. Buy decade far meeting writer social. Arm mouth garden against camera.\nTrouble try prevent religious shoulder. Smile yeah white audience.",
+        "bio": "Marriage wear effect well next eat question next. Method away baby any skill for reason rise. Table claim someone possible free shake range.\nForward your conference western. Forget old evening once."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
