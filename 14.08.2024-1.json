@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Cabrera",
+    "age": 19,
+    "address": {
+        "street": "Romero Landing",
+        "city": "Mirandashire",
+        "state": "Montana",
+        "zip": "24983"
+    },
+    "contact": {
+        "phone": "214.744.5195x9042",
+        "servicePhone": "800380595"
+    },
+    "birthday": "2006-12-09",
+    "ip": "192.137.118.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital option take order young team thank. South win evidence husband. Huge tonight expect player stage image.\nOnly education until feeling hot oil when. Name health remember real hand after send.",
+        "bio": "Figure option my key artist than happy itself. Resource others would line structure."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
