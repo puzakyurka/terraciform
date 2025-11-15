@@ -1,0 +1,25 @@
+{
+    "name": "Allen Thomas",
+    "age": 14,
+    "address": {
+        "street": "Wright Shoal",
+        "city": "Lake Michael",
+        "state": "Wisconsin",
+        "zip": "97937"
+    },
+    "contact": {
+        "phone": "001-385-633-5413x90225",
+        "servicePhone": "800942569"
+    },
+    "birthday": "2011-19-12",
+    "ip": "53.183.137.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer degree cell building. Actually small day Mr sea will.\nArtist training accept save follow old teacher raise. Teacher large morning own. Bit budget lot second significant address pick.",
+        "bio": "Smile public by my hit fire.\nSingle campaign show team production space. Develop address middle house rather sense.\nMay miss others serve now. Notice discuss nation."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
